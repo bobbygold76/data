@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - DataElite</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Add all the CSS from the main page here */
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #16213e;
+            --accent: #0f3460;
+            --gold: #e6b325;
+            --light: #f5f5f5;
+            --success: #2ecc71;
+            --text: #333333;
+            --white: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body { 
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--light);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            margin-bottom: 30px;
+            border-bottom: 1px solid rgba(230, 179, 37, 0.3);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo i {
+            font-size: 28px;
+            color: var(--gold);
+        }
+        
+        .logo h1 {
+            font-size: 24px;
+            font-weight: 700;
+            background: linear-gradient(to right, var(--gold), #ffd700);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .btn {
+            padding: 10px 20px;
+            background: var(--gold);
+            color: var(--primary);
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(230, 179, 37, 0.3);
+        }
+        
+        .support-container {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid rgba(230, 179, 37, 0.3);
+            margin-bottom: 30px;
+        }
+        
+        h1, h2, h3 {
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+        
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .contact-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .contact-card i {
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+        
+        .chat-section {
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .chat-instructions {
+            margin-bottom: 20px;
+            color: #cccccc;
+        }
+        
+        .chat-button {
+            background: var(--gold);
+            color: var(--primary);
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+        }
+        
+        .chat-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(230, 179, 37, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+                <h1>DataElite</h1>
+            </div>
+            <a href="index.html" class="btn">Back to Home</a>
+        </header>
+
+        <div class="support-container">
+            <h1>Customer Support</h1>
+            <p>We're here to help you with any issues or questions about our data services. Our support team is available 24/7.</p>
+            
+            <h2>Contact Methods</h2>
+            <div class="contact-methods">
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Support</h3>
+                    <p>support@DataElite.com</p>
+                    <p>Response within 2 hours</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone Support</h3>
+                    <p>+1 (234) 567-8900</p>
+                    <p>24/7 Available</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>Live Chat</h3>
+                    <p>Available on website</p>
+                    <p>Instant response</p>
+                </div>
+            </div>
+            
+            <!-- Direct Chat Section -->
+            <div class="chat-section">
+                <h2>Live Chat Support</h2>
+                <p class="chat-instructions">Click the button below to start a live chat with our support team. You'll be able to type your problem directly to our agents.</p>
+                
+                <button class="chat-button" onclick="openChat()">
+                    <i class="fas fa-comment-dots"></i>
+                    Start Live Chat Now
+                </button>
+                
+                <div style="margin-top: 20px; color: #cccccc;">
+                    <p><strong>Can't see the chat?</strong> The chat widget should appear as a small bubble in the bottom right corner of your screen.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Backup Contact Methods -->
+<div class="backup-contact" style="margin-top: 30px; padding: 20px; background: rgba(230, 179, 37, 0.1); border-radius: 10px;">
+    <h3 style="color: var(--gold); margin-bottom: 15px;">
+        <i class="fas fa-life-ring"></i> Alternative Contact Methods
+    </h3>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+        <div style="text-align: center;">
+            <i class="fas fa-envelope" style="font-size: 2rem; color: var(--gold); margin-bottom: 10px;"></i>
+            <p><strong>Email Us</strong></p>
+            <p>support@DataElite.com</p>
+        </div>
+        <div style="text-align: center;">
+            <i class="fas fa-phone" style="font-size: 2rem; color: var(--gold); margin-bottom: 10px;"></i>
+            <p><strong>Call Us</strong></p>
+            <p>+1 (234) 567-8900</p>
+        </div>
+        <div style="text-align: center;">
+            <i class="fas fa-whatsapp" style="font-size: 2rem; color: var(--gold); margin-bottom: 10px;"></i>
+            <p><strong>WhatsApp</strong></p>
+            <p>+1 (234) 567-8901</p>
+        </div>
+    </div>
+</div>
+
+    <!-- Tawk.to Script -->
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/68e2e70056b457194fb3ba45/1j6r5cmon';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+
+    <!-- Manual Chat Trigger -->
+    <div id="manual-chat-trigger" style="position: fixed; bottom: 20px; right: 20px; z-index: 10000; display: none;">
+        <button onclick="openChat()" style="background: #e6b325; color: #1a1a2e; border: none; border-radius: 50%; width: 60px; height: 60px; cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; font-size: 24px;">
+            <i class="fas fa-comments"></i>
+        </button>
+    </div>
+
+    <script>
+    function openChat() {
+        if (typeof Tawk_API !== 'undefined') {
+            Tawk_API.maximize();
+        } else {
+            alert('Chat is loading... Please wait a moment and try again.');
+            // Show manual button if Tawk.to fails
+            document.getElementById('manual-chat-trigger').style.display = 'block';
+        }
+    }
+
+    // Check if Tawk.to loads properly
+    setTimeout(function() {
+        if (typeof Tawk_API === 'undefined') {
+            console.log('Tawk.to not loaded - showing manual button');
+            document.getElementById('manual-chat-trigger').style.display = 'block';
+        } else {
+            console.log('Tawk.to loaded successfully');
+            // Customize the widget
+            Tawk_API.onLoad = function() {
+                Tawk_API.setAttributes({
+                    'name' : 'Customer',
+                    'email' : 'customer@dataelite.com'
+                }, function(error){});
+            };
+        }
+    }, 5000);
+
+    // Auto-open chat after 8 seconds
+    setTimeout(function() {
+        if (typeof Tawk_API !== 'undefined') {
+            const shouldAutoOpen = confirm("Need help? Our support agents are available to chat now!");
+            if (shouldAutoOpen) {
+                openChat();
+            }
+        }
+    }, 8000);
+    </script>
+    <!-- Manual Chat Trigger Button -->
+<div id="manual-chat-trigger" style="position: fixed; bottom: 20px; right: 20px; z-index: 10000;">
+    <button onclick="openTawkTo()" style="background: #e6b325; color: #1a1a2e; border: none; border-radius: 50%; width: 60px; height: 60px; cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; font-size: 24px;">
+        <i class="fas fa-comments"></i>
+    </button>
+</div>
+
+<script>
+function openTawkTo() {
+    if (typeof Tawk_API !== 'undefined') {
+        Tawk_API.maximize();
+    } else {
+        alert('Chat is loading... Please wait a moment and try again.');
+    }
+}
+
+// Check if Tawk.to is loaded
+function checkTawkTo() {
+    if (typeof Tawk_API === 'undefined') {
+        console.log('Tawk.to not loaded yet');
+        // Show manual button if Tawk.to fails
+        document.getElementById('manual-chat-trigger').style.display = 'block';
+    } else {
+        console.log('Tawk.to loaded successfully');
+        // Customize the widget
+        Tawk_API.onLoad = function() {
+            Tawk_API.setAttributes({
+                'name' : 'Customer',
+                'email' : 'customer@dataelite.com'
+            }, function(error){});
+        };
+    }
+}
+
+// Check after page loads
+setTimeout(checkTawkTo, 3000);
+</script>
+<!-- Updated Tawk.to Script -->
+<script type="text/javascript">
+var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+(function(){
+    // Force fresh connection
+    var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+    s1.async = true;
+    s1.src = 'https://embed.tawk.to/68e2e70056b457194fb3ba45/1j6r5cmon?v=' + new Date().getTime();
+    s1.charset = 'UTF-8';
+    s1.setAttribute('crossorigin', '*');
+    s0.parentNode.insertBefore(s1, s0);
+    
+    // Add error handling
+    s1.onerror = function() {
+        console.error('Failed to load Tawk.to script');
+        showManualChatButton();
+    };
+})();
+
+// Enhanced connection handling
+Tawk_API = Tawk_API || {};
+Tawk_API.onLoad = function(){
+    console.log('Tawk.to loaded successfully');
+    
+    // Set connection options
+    Tawk_API.setAttributes({
+        'name': 'Customer',
+        'email': '',
+        'hash': '68e2e70056b457194fb3ba45/1j6r5cmon'
+    }, function(error){});
+    
+    // Monitor connection status
+    Tawk_API.onStatusChange = function(status){
+        console.log('Tawk.to status:', status);
+        if (status === 'connected') {
+            console.log('Chat connected successfully');
+        } else if (status === 'reconnecting') {
+            console.log('Chat reconnecting...');
+            setTimeout(checkConnection, 5000);
+        }
+    };
+};
+
+function checkConnection() {
+    if (Tawk_API.getStatus() === 'reconnecting') {
+        console.log('Still reconnecting, showing manual options');
+        showManualChatButton();
+    }
+}
+
+function showManualChatButton() {
+    const manualBtn = document.getElementById('manual-chat-trigger');
+    if (manualBtn) manualBtn.style.display = 'block';
+}
+
+// Enhanced connection monitoring
+let connectionCheckInterval;
+
+function monitorConnection() {
+    const statusDiv = document.getElementById('connection-status');
+    const statusMessage = document.getElementById('status-message');
+    
+    if (typeof Tawk_API !== 'undefined') {
+        const status = Tawk_API.getStatus ? Tawk_API.getStatus() : 'unknown';
+        
+        switch(status) {
+            case 'online':
+                statusDiv.style.display = 'none';
+                statusMessage.innerHTML = '<span style="color: #2ecc71;">✅ Connected - You can chat now!</span>';
+                break;
+            case 'away':
+                statusDiv.style.display = 'block';
+                statusMessage.innerHTML = '<span style="color: #f39c12;">⚠️ Agent is away - You can still leave a message</span>';
+                break;
+            case 'offline':
+                statusDiv.style.display = 'block';
+                statusMessage.innerHTML = '<span style="color: #e74c3c;">❌ Offline - Please try email or phone support</span>';
+                break;
+            case 'reconnecting':
+                statusDiv.style.display = 'block';
+                statusMessage.innerHTML = '<span style="color: #f39c12;">🔄 Reconnecting... Please wait</span>';
+                break;
+            default:
+                statusDiv.style.display = 'block';
+                statusMessage.innerHTML = '<span style="color: #cccccc;">Checking connection status...</span>';
+        }
+    } else {
+        statusDiv.style.display = 'block';
+        statusMessage.innerHTML = '<span style="color: #e74c3c;">❌ Chat service not loaded</span>';
+    }
+}
+
+function retryConnection() {
+    if (typeof Tawk_API !== 'undefined' && Tawk_API.showWidget) {
+        Tawk_API.showWidget();
+    }
+    // Reload the script
+    const oldScript = document.querySelector('script[src*="tawk.to"]');
+    if (oldScript) oldScript.remove();
+    
+    // Re-add the script
+    const newScript = document.createElement('script');
+    newScript.src = 'https://embed.tawk.to/68e2e70056b457194fb3ba45/1j6r5cmon?v=' + new Date().getTime();
+    newScript.async = true;
+    newScript.charset = 'UTF-8';
+    newScript.setAttribute('crossorigin', '*');
+    document.head.appendChild(newScript);
+    
+    setTimeout(monitorConnection, 3000);
+}
+
+// Start monitoring
+setInterval(monitorConnection, 5000);
+setTimeout(monitorConnection, 2000);
+</script>
+
+</body>
+</html>
